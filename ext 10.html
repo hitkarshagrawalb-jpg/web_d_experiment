@@ -1,0 +1,75 @@
+<!DOCTYPE html> 
+<html lang="en"> 
+<head> 
+  <meta charset="UTF-8"> 
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"> 
+  <title>Responsive Navigation</title> 
+  <style> 
+    body { 
+      margin: 0; 
+      font-family: Arial, sans-serif; 
+    } 
+    nav { 
+      display: flex; 
+      justify-content: space-between; 
+      align-items: center; 
+      background: #333; 
+      padding: 1rem; 
+    } 
+    .logo { 
+      color: #fff; 
+      font-size: 1.5rem; 
+    } 
+    .menu { 
+      display: none; 
+      flex-direction: column; 
+      background: #444; 
+      position: absolute; 
+      top: 60px; 
+      right: 20px; 
+      width: 200px; 
+    } 
+    .menu a { 
+      color: #fff; 
+      padding: 1em; 
+      text-decoration: none; 
+      border-bottom: 1px solid #272424; 
+        display: block; 
+    } 
+    .hamburger { 
+      font-size: 2rem; 
+      color: #da3636; 
+      cursor: pointer; 
+    } 
+    /* Tablet & Desktop */ 
+    @media (min-width: 768px) { 
+      .menu { 
+        display: flex; 
+        flex-direction: row; 
+        position: static; 
+        background: none;
+          width: auto; 
+      } 
+      .hamburger { 
+        display: none; 
+      } 
+    } 
+  </style> 
+</head> 
+<body> 
+  <nav>  
+    <div class="logo">MySite</div> 
+    <div class="hamburger">☰</div> 
+    <div class="menu"> 
+      <a href="#">Home</a> 
+      <a href="#">About</a> 
+      <a href="#">Services</a> 
+      <a href="#">Contact</a> 
+      
+    </div> 
+  </nav> 
+ <H1>Hello!</H1>This is my website with a responsive navigation bar, so check this out with
+       the hamburger menu!
+       <img src="C:\Users\HITTU\Downloads\images (1).jpg" width="500px" height="300px">
+</body> 
+</html>
